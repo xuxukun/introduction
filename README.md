@@ -4,8 +4,7 @@
 
 Member of the Graduate Volunteer Teaching Group | Incoming Master’s Student, School of Telecommunications Engineering (expected enrollment in 2027)
 
-- **Email** · xxukun725@gmail.com
-- 3064817810@qq.com
+- **Email** · xxukun725@gmail.com  - 3064817810@qq.com
 - **ORCID** · [ORCID profile](https://orcid.org/YOUR-ORCID-ID)
 - **GitHub** · [GitHub profile](https://github.com/YOUR-USERNAME)
 - **Institutional Email:** No longer accessible following my undergraduate graduation in June 2026.
