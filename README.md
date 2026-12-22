@@ -6,6 +6,7 @@ Member of the Graduate Volunteer Teaching Group | Incoming Master’s Student, S
 
 - **Primary Email:** <xxukun725@gmail.com>
 - **Alternative Email:** <3064817810@qq.com>
+- **ORCID:**<https://orcid.org/0009-0004-4067-4867>
 - **GitHub:** [xuxukun](https://github.com/xuxukun)
 
 > **Note:** Since completing my undergraduate studies at Xidian University in June 2026, I no longer have access to my undergraduate email account. I remain affiliated with Xidian University as a member of its Graduate Volunteer Teaching Group and currently use my personal email for academic correspondence.
