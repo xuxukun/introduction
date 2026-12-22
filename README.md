@@ -4,10 +4,11 @@
 
 Member of the Graduate Volunteer Teaching Group | Incoming Master’s Student, School of Telecommunications Engineering (expected enrollment in 2027)
 
-- **Email** · xxukun725@gmail.com  - 3064817810@qq.com
-- **ORCID** · [ORCID profile](https://orcid.org/YOUR-ORCID-ID)
-- **GitHub** · [GitHub profile](https://github.com/xuxukun)
-- **Institutional Email:** No longer accessible following my undergraduate graduation in June 2026.
+- **Primary Email:** <xxukun725@gmail.com>
+- **Alternative Email:** <3064817810@qq.com>
+- **GitHub:** [xuxukun](https://github.com/xuxukun)
+
+> **Note:** Since completing my undergraduate studies at Xidian University in June 2026, I no longer have access to my undergraduate email account. I remain affiliated with Xidian University as a member of its Graduate Volunteer Teaching Group and currently use my personal email for academic correspondence.
 ## About Me
 
 In June 2026, I earned a bachelor’s degree in Mathematics and Applied Mathematics from the School of Mathematics and Statistics at Xidian University. I was admitted to the master’s program in Information and Communication Engineering at Xidian’s School of Telecommunications Engineering by recommendation and was exempt from the graduate entrance examination.
