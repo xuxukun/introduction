@@ -6,7 +6,7 @@ Member of the Graduate Volunteer Teaching Group | Incoming Master’s Student, S
 
 - **Email** · xxukun725@gmail.com  - 3064817810@qq.com
 - **ORCID** · [ORCID profile](https://orcid.org/YOUR-ORCID-ID)
-- **GitHub** · [GitHub profile](https://github.com/xuxukun/introduction)
+- **GitHub** · [GitHub profile](https://github.com/xuxukun)
 - **Institutional Email:** No longer accessible following my undergraduate graduation in June 2026.
 - **Contact Email:- 22079100065@stu.xidian.edu.cn
 ## About Me
