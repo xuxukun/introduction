@@ -8,7 +8,6 @@ Member of the Graduate Volunteer Teaching Group | Incoming Master’s Student, S
 - **ORCID** · [ORCID profile](https://orcid.org/YOUR-ORCID-ID)
 - **GitHub** · [GitHub profile](https://github.com/xuxukun)
 - **Institutional Email:** No longer accessible following my undergraduate graduation in June 2026.
-- **Contact Email:- 22079100065@stu.xidian.edu.cn
 ## About Me
 
 In June 2026, I earned a bachelor’s degree in Mathematics and Applied Mathematics from the School of Mathematics and Statistics at Xidian University. I was admitted to the master’s program in Information and Communication Engineering at Xidian’s School of Telecommunications Engineering by recommendation and was exempt from the graduate entrance examination.
